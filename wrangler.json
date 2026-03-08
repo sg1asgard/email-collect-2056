@@ -1,0 +1,16 @@
+{
+	"compatibility_date": "2025-10-08",
+	"main": "src/index.ts",
+	"name": "email-collect-2056",
+	"upload_source_maps": true,
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_id": "3d076090-b2be-43ad-a2bf-bba8aee7c675",
+			"database_name": "emails-database-2056"
+		}
+	],
+	"observability": {
+		"enabled": true
+	}
+}
